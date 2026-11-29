@@ -34,8 +34,8 @@
       "guide": "https://adam-s-tech.github.io/jarvis-guide-fr/",
       "video": "https://youtu.be/VOmHhN6hBoQ",
       "date_ajout": "2026-11-28",
-      "statut": "francise",
-      "test": "a_completer",
+      "statut": "partiel",
+      "test": "installation et desinstallation verifiees le 29/11/2026",
       "licence": "AGPL-3.0",
       "credits": "Fork de Roamies par Ken Kai, adaptation par Eric Tech, guide rédigé par AdamAI Lab",
       "tags": [
